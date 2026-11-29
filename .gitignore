@@ -1,0 +1,26 @@
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# Local data copies; obtain the source dataset separately
+data/raw/*
+!data/raw/.gitkeep
+data/processed/
+
+# Credentials, editor settings, and OS metadata
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local logs and archive files
+*.log
+*.zip

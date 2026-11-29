@@ -1,0 +1,11 @@
+machine,condition,training_rows,training_lots,test_rows,test_lots,features,baseline_fallback_rows
+machine_2,with,4162,2359,160,105,85,0
+machine_2,without,3540,1962,160,105,85,160
+machine_3,with,4162,2359,148,92,85,0
+machine_3,without,3478,1928,148,92,85,148
+machine_4,with,4162,2359,234,126,90,0
+machine_4,without,3102,1857,234,126,90,234
+machine_5,with,4162,2359,263,139,85,0
+machine_5,without,3646,2045,263,139,85,263
+machine_6,with,4162,2359,238,129,85,0
+machine_6,without,3817,2160,238,129,85,238

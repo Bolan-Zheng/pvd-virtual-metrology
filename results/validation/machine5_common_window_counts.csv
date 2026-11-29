@@ -1,0 +1,4 @@
+dataset,wafer_count,lot_count,machine_count,first_run,last_run
+training_with_machine5,1609,917,6,2022-11-10 12:07:11,2023-11-13 14:40:39
+training_without_machine5,1286,708,5,2022-11-10 18:18:37,2023-11-13 10:09:59
+validation_machine5,193,105,1,2023-11-20 08:21:07,2024-07-31 08:18:01

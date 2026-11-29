@@ -1,0 +1,5 @@
+subset,model,wafers,mae,rmse
+all_validation,random_forest,1023,0.24680254215373057,0.33553906725735994
+all_validation,equipment_mean_fallback,1023,0.2505398090891759,0.3176407339656021
+fallback_triggered,random_forest,554,0.26872322493153805,0.37153770273113323
+fallback_triggered,equipment_mean_fallback,554,0.27562435142063657,0.3412511162737875

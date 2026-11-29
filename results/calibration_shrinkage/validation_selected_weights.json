@@ -1,0 +1,17 @@
+{
+  "calibration_wafers": 5,
+  "scoring_mode": "immediate",
+  "delay_hours": 0,
+  "score_lots": 10,
+  "weight_grid": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "selection_metric": "Mean window MAE within machine, then equal machine weights",
+  "selected_local_weight": 0.75,
+  "selected_rf_offset_weight": 0.5,
+  "later_period_status": "Exploratory follow-up: this test period has already been inspected."
+}

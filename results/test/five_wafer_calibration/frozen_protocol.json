@@ -1,0 +1,21 @@
+{
+  "evaluation": "Later-period evaluation of a frozen calibration rule",
+  "prior_use": "This period was previously evaluated for the original models.",
+  "primary_method": "Mean of first five recorded target-machine wafers",
+  "calibration_wafers": 5,
+  "score_lots": 10,
+  "delays_h": [
+    0.0,
+    2.0
+  ],
+  "primary_delay_h": 0.0,
+  "primary_scoring_mode": "immediate",
+  "primary_metric": "MAE",
+  "secondary_metric": "RMSE",
+  "error_unit": "WIWNU percentage points",
+  "rf_prediction_column": "rf_without",
+  "baseline_column": "baseline_without",
+  "aggregation": "Average windows within machine, then equal machine weights",
+  "update_during_scoring": false,
+  "input_file": "results/test/machine_holdout_predictions.csv"
+}

@@ -1,0 +1,5 @@
+comparison,windows,wins,losses,ties
+corrected_vs_raw_rf,42,30,12,0
+corrected_vs_source,42,32,10,0
+local_vs_raw_rf,42,30,12,0
+local_vs_source,42,31,10,1
